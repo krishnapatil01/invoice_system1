@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Invoice System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <h1>Invoice System</h1>
+        <div class="nav-user">
+            <span id="roleBadge" class="role-badge">Loading...</span>
+            <span id="userName">User</span>
+            <button onclick="logout()"
+                style="width: auto; padding: 0.5rem 1rem; margin-left: 1rem; background: #ef4444;">Logout</button>
+        </div>
+    </div>
+
+    <div class="dashboard-container">
+        <h2 style="margin-bottom: 2rem;">Overview</h2>
+
+        <div class="grid">
+            <!-- Available to Everyone -->
+            <div class="feature-card">
+                <div class="feature-title">My Invoices</div>
+                <p style="color: var(--text-muted)">Create and manage your generated invoices.</p>
+                <button style="margin-top: 1rem;">Create New</button>
+            </div>
+
+            <!-- Admin Only -->
+            <div class="feature-card admin-only">
+                <div class="feature-title">User Management</div>
+                <p style="color: var(--text-muted)">Manage system users, roles, and permissions.</p>
+                <button style="margin-top: 1rem; background: var(--secondary-color);">Manage Users</button>
+            </div>
+
+            <div class="feature-card admin-only">
+                <div class="feature-title">System Settings</div>
+                <p style="color: var(--text-muted)">Configure application settings and logs.</p>
+                <button style="margin-top: 1rem; background: #64748b;">Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

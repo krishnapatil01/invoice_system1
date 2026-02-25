@@ -1,0 +1,6 @@
+com\example\invoice\controller\AuthController.class
+com\example\invoice\config\SecurityConfig.class
+com\example\invoice\model\User.class
+com\example\invoice\InvoiceSystemApplication.class
+com\example\invoice\service\UserService.class
+com\example\invoice\repository\UserRepository.class
